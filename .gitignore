@@ -1,0 +1,20 @@
+# Google service account
+RiderApp/google-service-account.json
+RiderApp/google-services.json
+AdminDashboard/src/components/Configuration/Stripe/Stripe.jsx:
+
+# Env files
+.env
+.env.*
+
+# Node / React secrets
+Admin Dashboard/.env
+Admin Dashboard/.env.local
+
+# Stripe / API configs (if any local config files)
+config/stripe.php
+config/api_keys.php
+
+# Logs & temp
+*.log
+*.tmp
