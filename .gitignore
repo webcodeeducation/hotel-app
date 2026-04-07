@@ -1,6 +1,8 @@
 # Google service account
 RiderApp/google-service-account.json
 RiderApp/google-services.json
+CustomerApp/google-services.json
+CustomerApp/google-services-prod.json
 AdminDashboard/src/components/Configuration/Stripe/Stripe.jsx:
 
 # Env files
@@ -8,8 +10,8 @@ AdminDashboard/src/components/Configuration/Stripe/Stripe.jsx:
 .env.*
 
 # Node / React secrets
-Admin Dashboard/.env
-Admin Dashboard/.env.local
+AdminDashboard/.env
+AdminDashboard/.env.local
 
 # Stripe / API configs (if any local config files)
 config/stripe.php
